@@ -1,0 +1,316 @@
+{
+ "schema": "ut-codes/2",
+ "salt": "983c4d66e185f1ca8f5300889daf2aed",
+ "codes": {
+  "93418b0cc5684f582083606163e1419396128aa770e108a076ae97cdbd79f44a": {
+   "variant": "A",
+   "pool": "pilot",
+   "pilot": true
+  },
+  "b42ddb2e5a1ddda3c7b1a4cd301dada5b6b0eb999f5c4db6bbb30232d0d526ee": {
+   "variant": "B",
+   "pool": "pilot",
+   "pilot": true
+  },
+  "d99176cd3af6244b8e7262abaa78a9c873a86948ce6f6a1ddd06cf1def966ef4": {
+   "variant": "A",
+   "pool": "P",
+   "pilot": false
+  },
+  "64becee341b87a1d8cd949d31c9a729a86be0810b37585fcf1df6fb873623263": {
+   "variant": "B",
+   "pool": "P",
+   "pilot": false
+  },
+  "e6d089de13e0a9777b57bf2f197ec6998f00ed5bddc959f43dad4151b4d9753c": {
+   "variant": "B",
+   "pool": "P",
+   "pilot": false
+  },
+  "744992e1c89807cb11cef3a9f7ffe0c2ae9bfed6829aef3426f6fdd56ef22da3": {
+   "variant": "A",
+   "pool": "P",
+   "pilot": false
+  },
+  "e42f96f0b83dd53e73640c2014ca0666bacde151b01b01a2506b3d4cee6969bb": {
+   "variant": "B",
+   "pool": "P",
+   "pilot": false
+  },
+  "28670d1cb54ec7846e0ee8c3aa564f40f4a1a9820b8fbd5a4e18ecd8fff19504": {
+   "variant": "A",
+   "pool": "P",
+   "pilot": false
+  },
+  "11d9815e342298f60646a18b253b774aff0b0a29fc4b6552bac74da8786ff035": {
+   "variant": "A",
+   "pool": "P",
+   "pilot": false
+  },
+  "3213df278ab8e653e88149797dd96af38c84ef976b55ccf38bd17e435d7ae5e2": {
+   "variant": "B",
+   "pool": "P",
+   "pilot": false
+  },
+  "4be1e82b932ef954eca76b9c0d94b6f3bd8ae056243cf510e70ef0c30058e47a": {
+   "variant": "A",
+   "pool": "P",
+   "pilot": false
+  },
+  "574415e0acc5fb325ec770bfa7f2974415bae613aee47b51cad08e97f99e621b": {
+   "variant": "B",
+   "pool": "P",
+   "pilot": false
+  },
+  "42daf6b3e9b8cf8000bf35c2c2ce299caf670da739e0a4c6ab4086a05a019796": {
+   "variant": "A",
+   "pool": "P",
+   "pilot": false
+  },
+  "6f636abcd932856afffdc610fa7baf88e6487a08ced836a1642e98a3c9e6c33c": {
+   "variant": "B",
+   "pool": "P",
+   "pilot": false
+  },
+  "affe522a3e24ee6c52cebc20115947f3e0817662faaf5477f18385e5d35f5d41": {
+   "variant": "A",
+   "pool": "P",
+   "pilot": false
+  },
+  "3fdcd4afa3636a6cc98d374af496e451d9191a61da01874486e56846345a442d": {
+   "variant": "B",
+   "pool": "P",
+   "pilot": false
+  },
+  "bf5f8d7cda72f3dffaad79a3e4a3152c2f676f88c1c5b5483b4d3888ff7457cb": {
+   "variant": "A",
+   "pool": "P",
+   "pilot": false
+  },
+  "410b0bb3d8a8ab0d4b149e05057e81c99f223e3b8b336c581683b31103d0e6c5": {
+   "variant": "B",
+   "pool": "P",
+   "pilot": false
+  },
+  "eccde2ed76396c3d085918bca1a74c23002de3aa546afaf6c34878801c4d2be9": {
+   "variant": "A",
+   "pool": "P",
+   "pilot": false
+  },
+  "1d8968e33a0e49222cf7a8d446107074d8f9b72d62e525a1e5198c57b9110dc1": {
+   "variant": "A",
+   "pool": "P",
+   "pilot": false
+  },
+  "7e3913d72f8a4070f387451ccf7ab349fb2b6f92b211ae41e5ea1c4abdc55826": {
+   "variant": "B",
+   "pool": "P",
+   "pilot": false
+  },
+  "218e530472ac9157845512e5bfb5bb9be552096cff83c18e41ca62386661bbd7": {
+   "variant": "B",
+   "pool": "P",
+   "pilot": false
+  },
+  "f922cf14bae61d57926aa279bdfb3d31340681908827abde9ec71e54ee5cb36f": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "961382a64d8f8fd21b91bd35e3faa7ccd701a49ac03a3775578886213225f439": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "8a995bd881aee64efb0332ac20eef700b6ab44c28d3d4b6259d8d7c347332a83": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "ba87ac08960a9b9e442aa7b9052c67bfed36283cf529086ebbe2022144d1738d": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "6793bad90cf09aff30989efe9b29faecbfa6e10ee797c538157af1e9b6cc5cba": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "1fdd56b34e5d6e5efab36b5168b0c98c3a821c0556c9c215892f3d2831a72996": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "4017e31f4c245cbbaa16e03251e7108568886d064b44d3551de346aa4818aa79": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "5ef7d6c042963d980c66ac2ec7d432fc182100b0fca5c0118f3fe3dd802ea3ab": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "29b2d9682120165efcbd29be8ce12b77a85941e04f15dfb19ca79a8747ead69c": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "8087dbc2373c09822a54535572c5857829f0130dabb7628426100bcb3656b590": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "35eb30948efb4b5f582051c9cb19584aa73f4223dedbf1af4ec2de34a3ddf62a": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "2abadbce0c67086dbd1de54d113a65e361f4a208fd69e8b85c3f6a5c71b03846": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "977332c400a164a56ed91945aa08ada212951ddb06029cfc9cc7348a7345bb64": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "e314e0eb06f8aac6b70116b8bf02a466ff6894a07451db7b714a2465b038584f": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "2241d01d9d38407382000e14541df559d77c1d3bc289f2e45762139c23d248f8": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "d8a88cd4823ebb93964ea21cd5f259a2e7be99d329768cea43eda7b1929872fe": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "569b92f0f3bb28556458f3023ba0b9a7c81267fcd3878cfc4f8027db0f50690a": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "8fcff2a8c2f738423a0297cfab0db8daa0cf337ef9562cf9f5b6a5bf84f41452": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "727c8a749360414416b7d44471dbfac17e9c95fe7920f7057fcd0ae020dc6d43": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "10714c19423a930f5d4dd2218b0f0be539c718a55bbdb351976d3530b015e50a": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "ddcda665d4a08b8114f411286043c7ab54c29d552cb3a140c3d979243cfc657a": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "659914b0b7e6b3ae465b680f49be952fe1bf6dd0f459fbf34725485c62e7e666": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "be9e4a624b4ec610257a46866235a63a771e63f148a4259706006dfa74169119": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "e347c7e17c989f9e5863e540ea43feb69a8badfd7e41a5478b6b05ff8ff62bd0": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "442fc3c278199efae2e5c1da242865b0d76dc11c95ed10e38437609bcb3267ad": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "18159e97cce49944cfd535754a77eea459714028dec7510a855b670441e9c47c": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "71b8d006c17d2428113deab73067f3dd364b94acc659220687018d93393a292a": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "b25cfd49b2206e0efb21ae394188aab3bdf7ca8f2d55051e54d748e1378384bc": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "aacd886ff45a54fa3d1e9b9c5c6ec7d1eaf23cca066712f0b0fb64ed415bba5b": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "0cdef3dac33990f09d08b35255bf08d31d75c8f5a66bafd32b2cba8b2764f9d4": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "c86b7822136420037abbffc078c1067635dbe0816bcba00ba3578fe017422799": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "c605763dc612c9d6de9b9bdff9c45c3a967ea8576cc5eb2a0867c09334a0a0b5": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "956da950c199bde31176385f1c8b8fa835efcbb0b920e6e99099b31889c674af": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "b7598f6a4932f256efeb24305c023f1302c07084b675d9acb11ff8b601059a63": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "d232e039b657e010a1031d102363d10cee4e97c9461f21525c63580c7e433cd7": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "1940f40dca0e0185124e136ed5f531bd4c8407b96084a59aa4f01bec9568c308": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "40f267f7f8102b8cc1bd3be0ed213598c93506208cd58259070fba886449ce0c": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  },
+  "d071cdd2f6c01cb7a55c9caaafadf0fa4b8a69ac138d4ec1dc4b4d38a6b60432": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "3da46f2712ed2df09334c125ac3f0cc29ee74bff3c2936edd0ea3c66450d5949": {
+   "variant": "A",
+   "pool": "S",
+   "pilot": false
+  },
+  "357170439d216d5422edb4849e8d1af62c905c0f134b9760a3f60a6b9f5d3c39": {
+   "variant": "B",
+   "pool": "S",
+   "pilot": false
+  }
+ }
+}

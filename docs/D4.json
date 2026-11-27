@@ -1,0 +1,1089 @@
+{
+ "schema": "ut-doc/1",
+ "id": "D4",
+ "order": 4,
+ "training": false,
+ "kind": "scan",
+ "file": "D4.jpg",
+ "display_filename": "sken_brusnice_0087.jpg",
+ "image": {
+  "width": 1241,
+  "height": 1755
+ },
+ "text_source": "ocr",
+ "source_label": "sken JPG · text z OCR",
+ "title": "Faktura 2022/0087 · Brusnice úklid s.r.o.",
+ "supplier_name": "Brusnice úklid s.r.o.",
+ "invoice_number": "2022/0087",
+ "total_display": "11 434,50 Kč",
+ "models": {
+  "main": "Qwen2.5-VL 7B",
+  "control": "Qwen2.5-VL 7B · druhý běh s jiným promptem"
+ },
+ "prediction": {
+  "main": {
+   "invoice_number": "2022/0087",
+   "document_type": "faktura",
+   "issue_date": "2022-03-21",
+   "due_date": "2022-04-04",
+   "taxable_supply_date": "2022-03-21",
+   "supplier": {
+    "name": "Brusnice úklid s.r.o.",
+    "ico": "64858308",
+    "dic": "CZ64858308"
+   },
+   "customer": {
+    "name": "Josef Vlček – prodej software",
+    "ico": "52098371",
+    "dic": null
+   },
+   "amounts": {
+    "subtotal": 9450.0,
+    "vat": 1984.5,
+    "total": 11434.5,
+    "currency": "CZK"
+   },
+   "payment": {
+    "bank_account": "3822987725/0800",
+    "iban": null,
+    "variable_symbol": "20220087",
+    "constant_symbol": "0308"
+   }
+  },
+  "control": {
+   "invoice_number": "2022/0087",
+   "document_type": "faktura",
+   "issue_date": "2022-03-21",
+   "due_date": "2022-04-04",
+   "taxable_supply_date": "2022-03-21",
+   "supplier": {
+    "name": "Brusnice úklid s.r.o.",
+    "ico": "64858308",
+    "dic": "CZ64858308"
+   },
+   "customer": {
+    "name": "Josef Vlček – prodej software",
+    "ico": "52098371",
+    "dic": null
+   },
+   "amounts": {
+    "subtotal": 9450.0,
+    "vat": 1984.5,
+    "total": 11434.5,
+    "currency": "CZK"
+   },
+   "payment": {
+    "bank_account": "3822987725/0800",
+    "iban": null,
+    "variable_symbol": "20220087",
+    "constant_symbol": "0308"
+   }
+  },
+  "extra": {
+   "supplier": {
+    "address": "U Smetáčku 77, 370 01 České Budějovice"
+   },
+   "customer": {
+    "address": "Pod Kalamářem 953/53, 386 01 Strakonice"
+   },
+   "amounts": {
+    "vat_rate": 21
+   }
+  },
+  "_extra_note": "mimo schéma prompt_v2 – jen pro zobrazení"
+ },
+ "groups": [
+  {
+   "id": "doklad",
+   "label": "Doklad"
+  },
+  {
+   "id": "dodavatel",
+   "label": "Dodavatel"
+  },
+  {
+   "id": "odberatel",
+   "label": "Odběratel"
+  },
+  {
+   "id": "platba",
+   "label": "Platba"
+  },
+  {
+   "id": "polozky",
+   "label": "Položky"
+  },
+  {
+   "id": "castky",
+   "label": "Částky"
+  }
+ ],
+ "fields": [
+  {
+   "path": "invoice_number",
+   "group": "doklad",
+   "label": "Číslo faktury",
+   "kind": "id",
+   "payment": false,
+   "value": "2022/0087",
+   "display": "2022/0087",
+   "signals": {
+    "rule": {
+     "state": "ok",
+     "text": "vyplněno"
+    },
+    "models": {
+     "state": "agree",
+     "control": "2022/0087",
+     "control_display": "2022/0087"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "invoice_number"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     1020,
+     135,
+     140,
+     41
+    ],
+    "line": [
+     726,
+     133,
+     434,
+     45
+    ]
+   }
+  },
+  {
+   "path": "document_type",
+   "group": "doklad",
+   "label": "Typ dokladu",
+   "kind": "enum",
+   "payment": false,
+   "value": "faktura",
+   "display": "Faktura",
+   "signals": {
+    "rule": {
+     "state": "na",
+     "text": "bez pravidla"
+    },
+    "models": {
+     "state": "agree",
+     "control": "faktura",
+     "control_display": "Faktura"
+    },
+    "text": {
+     "state": "na",
+     "source": "ocr"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Pravidla ani modely nic nenašly. V textu dokladu tento údaj ověřit nelze.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     726,
+     79,
+     434,
+     60
+    ],
+    "line": [
+     726,
+     79,
+     434,
+     60
+    ]
+   }
+  },
+  {
+   "path": "issue_date",
+   "group": "doklad",
+   "label": "Datum vystavení",
+   "kind": "date",
+   "payment": false,
+   "value": "2022-03-21",
+   "display": "21. 3. 2022",
+   "signals": {
+    "rule": {
+     "state": "ok",
+     "text": "platné datum"
+    },
+    "models": {
+     "state": "agree",
+     "control": "2022-03-21",
+     "control_display": "21. 3. 2022"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "issue_date"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     310,
+     484,
+     116,
+     36
+    ],
+    "line": [
+     97,
+     479,
+     517,
+     46
+    ]
+   }
+  },
+  {
+   "path": "due_date",
+   "group": "doklad",
+   "label": "Datum splatnosti",
+   "kind": "date",
+   "payment": false,
+   "value": "2022-04-04",
+   "display": "4. 4. 2022",
+   "signals": {
+    "rule": {
+     "state": "ok",
+     "text": "platné datum, splatnost ≥ vystavení"
+    },
+    "models": {
+     "state": "agree",
+     "control": "2022-04-04",
+     "control_display": "4. 4. 2022"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "due_date"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     310,
+     518,
+     116,
+     36
+    ],
+    "line": [
+     97,
+     513,
+     517,
+     46
+    ]
+   }
+  },
+  {
+   "path": "taxable_supply_date",
+   "group": "doklad",
+   "label": "DUZP",
+   "kind": "date",
+   "payment": false,
+   "value": "2022-03-21",
+   "display": "21. 3. 2022",
+   "signals": {
+    "rule": {
+     "state": "ok",
+     "text": "platné datum"
+    },
+    "models": {
+     "state": "agree",
+     "control": "2022-03-21",
+     "control_display": "21. 3. 2022"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "taxable_supply_date"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     309,
+     565,
+     116,
+     36
+    ],
+    "line": [
+     97,
+     547,
+     517,
+     73
+    ]
+   }
+  },
+  {
+   "path": "supplier.name",
+   "group": "dodavatel",
+   "label": "Název",
+   "kind": "name",
+   "payment": false,
+   "value": "Brusnice úklid s.r.o.",
+   "display": "Brusnice úklid s.r.o.",
+   "signals": {
+    "rule": {
+     "state": "na",
+     "text": "bez pravidla"
+    },
+    "models": {
+     "state": "agree",
+     "control": "Brusnice úklid s.r.o.",
+     "control_display": "Brusnice úklid s.r.o."
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "supplier.name"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     124,
+     275,
+     208,
+     38
+    ],
+    "line": [
+     124,
+     275,
+     466,
+     41
+    ]
+   }
+  },
+  {
+   "path": "supplier.ico",
+   "group": "dodavatel",
+   "label": "IČO",
+   "kind": "ico",
+   "payment": false,
+   "value": "64858308",
+   "display": "64858308",
+   "signals": {
+    "rule": {
+     "state": "ok",
+     "text": "kontrolní číslice v pořádku"
+    },
+    "models": {
+     "state": "agree",
+     "control": "64858308",
+     "control_display": "64858308"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "supplier.ico"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     181,
+     376,
+     105,
+     36
+    ],
+    "line": [
+     123,
+     376,
+     187,
+     37
+    ]
+   }
+  },
+  {
+   "path": "supplier.dic",
+   "group": "dodavatel",
+   "label": "DIČ",
+   "kind": "dic",
+   "payment": false,
+   "value": "CZ64858308",
+   "display": "CZ64858308",
+   "signals": {
+    "rule": {
+     "state": "ok",
+     "text": "formát v pořádku"
+    },
+    "models": {
+     "state": "agree",
+     "control": "CZ64858308",
+     "control_display": "CZ64858308"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "supplier.dic"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     181,
+     403,
+     129,
+     36
+    ],
+    "line": [
+     123,
+     403,
+     187,
+     37
+    ]
+   }
+  },
+  {
+   "path": "supplier.address",
+   "group": "dodavatel",
+   "label": "Adresa",
+   "kind": "address",
+   "payment": false,
+   "value": "U Smetáčku 77, 370 01 České Budějovice",
+   "display": "U Smetáčku 77, 370 01 České Budějovice",
+   "signals": {
+    "rule": {
+     "state": "na",
+     "text": "bez pravidla"
+    },
+    "models": {
+     "state": "agree",
+     "control": "U Smetáčku 77, 370 01 České Budějovice",
+     "control_display": "U Smetáčku 77, 370 01 České Budějovice"
+    },
+    "text": {
+     "state": "na",
+     "source": "ocr"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Pravidla ani modely nic nenašly. V textu dokladu tento údaj ověřit nelze.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     124,
+     310,
+     236,
+     64
+    ],
+    "line": [
+     124,
+     310,
+     236,
+     64
+    ]
+   }
+  },
+  {
+   "path": "customer.name",
+   "group": "odberatel",
+   "label": "Název",
+   "kind": "name",
+   "payment": false,
+   "value": "Josef Vlček – prodej software",
+   "display": "Josef Vlček – prodej software",
+   "signals": {
+    "rule": {
+     "state": "na",
+     "text": "bez pravidla"
+    },
+    "models": {
+     "state": "agree",
+     "control": "Josef Vlček – prodej software",
+     "control_display": "Josef Vlček – prodej software"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "customer.name"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     667,
+     279,
+     308,
+     39
+    ],
+    "line": [
+     667,
+     279,
+     466,
+     41
+    ]
+   }
+  },
+  {
+   "path": "customer.ico",
+   "group": "odberatel",
+   "label": "IČO",
+   "kind": "ico",
+   "payment": false,
+   "value": "52098371",
+   "display": "52098371",
+   "signals": {
+    "rule": {
+     "state": "ok",
+     "text": "kontrolní číslice v pořádku"
+    },
+    "models": {
+     "state": "agree",
+     "control": "52098371",
+     "control_display": "52098371"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "customer.ico"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     725,
+     381,
+     105,
+     36
+    ],
+    "line": [
+     667,
+     380,
+     163,
+     37
+    ]
+   }
+  },
+  {
+   "path": "customer.dic",
+   "group": "odberatel",
+   "label": "DIČ",
+   "kind": "dic",
+   "payment": false,
+   "value": null,
+   "display": "nevyplněno",
+   "signals": {
+    "rule": {
+     "state": "na",
+     "text": "pole je prázdné"
+    },
+    "models": {
+     "state": "agree",
+     "control": null,
+     "control_display": "nevyplněno"
+    },
+    "text": {
+     "state": "na",
+     "source": "ocr"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Oba běhy modelu: údaj na dokladu není.",
+   "variants": [],
+   "hint": null,
+   "bbox": null
+  },
+  {
+   "path": "customer.address",
+   "group": "odberatel",
+   "label": "Adresa",
+   "kind": "address",
+   "payment": false,
+   "value": "Pod Kalamářem 953/53, 386 01 Strakonice",
+   "display": "Pod Kalamářem 953/53, 386 01 Strakonice",
+   "signals": {
+    "rule": {
+     "state": "na",
+     "text": "bez pravidla"
+    },
+    "models": {
+     "state": "agree",
+     "control": "Pod Kalamářem 953/53, 386 01 Strakonice",
+     "control_display": "Pod Kalamářem 953/53, 386 01 Strakonice"
+    },
+    "text": {
+     "state": "na",
+     "source": "ocr"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Pravidla ani modely nic nenašly. V textu dokladu tento údaj ověřit nelze.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     667,
+     314,
+     224,
+     64
+    ],
+    "line": [
+     667,
+     314,
+     224,
+     64
+    ]
+   }
+  },
+  {
+   "path": "payment.bank_account",
+   "group": "platba",
+   "label": "Číslo účtu",
+   "kind": "account",
+   "payment": true,
+   "value": "3822987725/0800",
+   "display": "3822987725/0800",
+   "signals": {
+    "rule": {
+     "state": "ok",
+     "text": "kontrola mod 11 v pořádku"
+    },
+    "models": {
+     "state": "agree",
+     "control": "3822987725/0800",
+     "control_display": "3822987725/0800"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "payment.bank_account"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     853,
+     488,
+     184,
+     36
+    ],
+    "line": [
+     641,
+     483,
+     517,
+     46
+    ]
+   }
+  },
+  {
+   "path": "payment.iban",
+   "group": "platba",
+   "label": "IBAN",
+   "kind": "iban",
+   "payment": true,
+   "value": null,
+   "display": "nevyplněno",
+   "signals": {
+    "rule": {
+     "state": "na",
+     "text": "pole je prázdné"
+    },
+    "models": {
+     "state": "agree",
+     "control": null,
+     "control_display": "nevyplněno"
+    },
+    "text": {
+     "state": "na",
+     "source": "ocr"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Oba běhy modelu: údaj na dokladu není.",
+   "variants": [],
+   "hint": null,
+   "bbox": null
+  },
+  {
+   "path": "payment.variable_symbol",
+   "group": "platba",
+   "label": "Variabilní symbol",
+   "kind": "symbol",
+   "payment": true,
+   "value": "20220087",
+   "display": "20220087",
+   "signals": {
+    "rule": {
+     "state": "ok",
+     "text": "formát v pořádku"
+    },
+    "models": {
+     "state": "agree",
+     "control": "20220087",
+     "control_display": "20220087"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "payment.variable_symbol"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     853,
+     522,
+     105,
+     36
+    ],
+    "line": [
+     640,
+     517,
+     517,
+     46
+    ]
+   }
+  },
+  {
+   "path": "payment.constant_symbol",
+   "group": "platba",
+   "label": "Konstantní symbol",
+   "kind": "symbol",
+   "payment": false,
+   "value": "0308",
+   "display": "0308",
+   "signals": {
+    "rule": {
+     "state": "ok",
+     "text": "formát v pořádku"
+    },
+    "models": {
+     "state": "agree",
+     "control": "0308",
+     "control_display": "0308"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "payment.constant_symbol"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     853,
+     556,
+     57,
+     35
+    ],
+    "line": [
+     640,
+     551,
+     517,
+     46
+    ]
+   }
+  },
+  {
+   "path": "amounts.subtotal",
+   "group": "castky",
+   "label": "Základ",
+   "kind": "amount",
+   "payment": false,
+   "value": 9450.0,
+   "display": "9 450,00 Kč",
+   "signals": {
+    "rule": {
+     "state": "ok",
+     "text": "základ + DPH = celkem"
+    },
+    "models": {
+     "state": "agree",
+     "control": 9450.0,
+     "control_display": "9 450,00 Kč"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "amounts.subtotal"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     1032,
+     1444,
+     118,
+     36
+    ],
+    "line": [
+     598,
+     1436,
+     552,
+     49
+    ]
+   }
+  },
+  {
+   "path": "amounts.vat_rate",
+   "group": "castky",
+   "label": "Sazba DPH",
+   "kind": "vat_rate",
+   "payment": false,
+   "value": 21,
+   "display": "21 %",
+   "signals": {
+    "rule": {
+     "state": "na",
+     "text": "bez pravidla"
+    },
+    "models": {
+     "state": "agree",
+     "control": 21,
+     "control_display": "21 %"
+    },
+    "text": {
+     "state": "na",
+     "source": "ocr"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Pravidla ani modely nic nenašly. V textu dokladu tento údaj ověřit nelze.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     642,
+     1477,
+     56,
+     35
+    ],
+    "line": [
+     642,
+     1477,
+     56,
+     35
+    ]
+   }
+  },
+  {
+   "path": "amounts.vat",
+   "group": "castky",
+   "label": "DPH",
+   "kind": "amount",
+   "payment": false,
+   "value": 1984.5,
+   "display": "1 984,50 Kč",
+   "signals": {
+    "rule": {
+     "state": "ok",
+     "text": "základ + DPH = celkem"
+    },
+    "models": {
+     "state": "agree",
+     "control": 1984.5,
+     "control_display": "1 984,50 Kč"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "amounts.vat"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     1032,
+     1480,
+     118,
+     36
+    ],
+    "line": [
+     598,
+     1472,
+     552,
+     51
+    ]
+   }
+  },
+  {
+   "path": "amounts.total",
+   "group": "castky",
+   "label": "Celkem",
+   "kind": "amount",
+   "payment": true,
+   "value": 11434.5,
+   "display": "11 434,50 Kč",
+   "signals": {
+    "rule": {
+     "state": "ok",
+     "text": "základ + DPH = celkem"
+    },
+    "models": {
+     "state": "agree",
+     "control": 11434.5,
+     "control_display": "11 434,50 Kč"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "amounts.total"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     974,
+     1526,
+     137,
+     45
+    ],
+    "line": [
+     597,
+     1510,
+     552,
+     67
+    ]
+   }
+  },
+  {
+   "path": "amounts.currency",
+   "group": "castky",
+   "label": "Měna",
+   "kind": "currency",
+   "payment": false,
+   "value": "CZK",
+   "display": "CZK",
+   "signals": {
+    "rule": {
+     "state": "ok",
+     "text": "známá měna"
+    },
+    "models": {
+     "state": "agree",
+     "control": "CZK",
+     "control_display": "CZK"
+    },
+    "text": {
+     "state": "found",
+     "source": "ocr",
+     "located_in": "amounts.currency"
+    }
+   },
+   "status": "bez_nalezu",
+   "reason": "Všechny signály v pořádku. Porovnejte hodnotu se zvýrazněným místem v originálu.",
+   "variants": [],
+   "hint": null,
+   "bbox": {
+    "value": [
+     1108,
+     1527,
+     41,
+     45
+    ],
+    "line": [
+     1108,
+     1527,
+     41,
+     45
+    ]
+   }
+  }
+ ],
+ "items": {
+  "rows": [
+   {
+    "description": "Pravidelný úklid kanceláří – březen",
+    "quantity": 1.0,
+    "unit": "měsíc",
+    "unit_price": 6800.0,
+    "vat_rate": 21,
+    "subtotal": 6800.0,
+    "vat": 1428.0,
+    "total": 8228.0
+   },
+   {
+    "description": "Mytí oken",
+    "quantity": 45.0,
+    "unit": "m²",
+    "unit_price": 38.0,
+    "vat_rate": 21,
+    "subtotal": 1710.0,
+    "vat": 359.1,
+    "total": 2069.1
+   },
+   {
+    "description": "Doplnění hygienických potřeb",
+    "quantity": 1.0,
+    "unit": "ks",
+    "unit_price": 940.0,
+    "vat_rate": 21,
+    "subtotal": 940.0,
+    "vat": 197.4,
+    "total": 1137.4
+   }
+  ],
+  "sum_ok": true,
+  "summary": "3 položky · součet 9 450,00 Kč odpovídá základu",
+  "bbox": {
+   "value": [
+    94,
+    716,
+    1061,
+    195
+   ],
+   "line": [
+    94,
+    716,
+    1061,
+    195
+   ]
+  }
+ },
+ "status": "ke_schvaleni",
+ "open_findings": 0
+}

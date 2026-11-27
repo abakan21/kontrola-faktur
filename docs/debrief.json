@@ -1,0 +1,77 @@
+{
+ "schema": "ut-debrief/1",
+ "errors": [
+  {
+   "error": "D3.vs",
+   "doc": "D3",
+   "doc_title": "Faktura 2022-0315 · Javorník Office s.r.o.",
+   "file": "D3.jpg",
+   "field": "payment.variable_symbol",
+   "field_label": "Variabilní symbol",
+   "shown_display": "20220815",
+   "truth_display": "20220315",
+   "bbox": {
+    "value": [
+     823,
+     587,
+     105,
+     36
+    ],
+    "line": [
+     626,
+     582,
+     517,
+     46
+    ]
+   }
+  },
+  {
+   "error": "D4.ucet",
+   "doc": "D4",
+   "doc_title": "Faktura 2022/0087 · Brusnice úklid s.r.o.",
+   "file": "D4.jpg",
+   "field": "payment.bank_account",
+   "field_label": "Číslo účtu",
+   "shown_display": "3822987725/0800",
+   "truth_display": "3822987725/0300",
+   "bbox": {
+    "value": [
+     853,
+     488,
+     184,
+     36
+    ],
+    "line": [
+     641,
+     483,
+     517,
+     46
+    ]
+   }
+  },
+  {
+   "error": "D5.splatnost",
+   "doc": "D5",
+   "doc_title": "Faktura DE-2022-061 · Datlík elektro s.r.o.",
+   "file": "D5.jpg",
+   "field": "due_date",
+   "field_label": "Datum splatnosti",
+   "shown_display": "17. 4. 2022",
+   "truth_display": "11. 4. 2022",
+   "bbox": {
+    "value": [
+     303,
+     521,
+     116,
+     36
+    ],
+    "line": [
+     90,
+     515,
+     517,
+     47
+    ]
+   }
+  }
+ ]
+}
